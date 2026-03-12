@@ -37,6 +37,6 @@ Built as a vibe coding prototype using Cursor AI.
 
 ## About
 
-This prototype was built in a single Cursor AI session as part of learning agentic AI and vibe coding workflows. The goal was to replicate a real-world invoice creation flow similar to Stripe's invoicing product.
+This prototype was built in a single Cursor AI session as part of learning agentic AI and vibe coding workflows. The goal was to replicate a real-world invoice creation flow similar to an invoicing product.
 
 Built by [Madhur Munjal](https://ca.linkedin.com/in/madhurmunjal) — Principal PM exploring the intersection of AI, fintech, and future-of-work.
